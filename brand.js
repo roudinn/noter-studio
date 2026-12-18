@@ -2,7 +2,7 @@
 // После правок перезапустите сервер и обновите страницу.
 globalThis.NOTER_CONFIG = {
   wordmark: 'NOTER',
-  name: 'Хорус',
+  name: 'Нотер',
   price: 14990,
   subscription: 390,
   bonusDays: 30,
