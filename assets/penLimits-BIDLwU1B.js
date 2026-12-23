@@ -1,1 +1,0 @@
-var e=class extends Error{info;constructor(e,t){super(e),this.info=t}},t=15e4,n=15e3,r=`Больше 150 000 точек в рисунке. Сократи число узлов или раздели рисунок на слои.`;export{r as i,t as n,n as r,e as t};
